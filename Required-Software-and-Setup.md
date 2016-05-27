@@ -8,7 +8,7 @@
 
 3.  Install Titan as instructed in the first grey box [here](https://github.com/bmeg/gaea/blob/master/README.md#usage). This assumes you have git set-up on your computer.
 
-4.  [Install sbt, or scala build tool](http://www.scala-sbt.org/0.13/docs/Setup.html).  
+4.  [Install sbt, or simple build tool](http://www.scala-sbt.org/0.13/docs/Setup.html).  
 Mac installation: [here](http://www.scala-sbt.org/0.13/docs/Installing-sbt-on-Mac.html)  
 Linux installation: [here](http://www.scala-sbt.org/0.13/docs/Installing-sbt-on-Linux.html)
 
