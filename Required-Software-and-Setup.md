@@ -1,12 +1,12 @@
 ### Gaea dependencies installation instructions:
 
-1.  Install Titan as instructed in the first grey box [here](https://github.com/bmeg/gaea/blob/master/README.md#usage). This assumes you have git set-up on your computer.
-
-2.  Make sure you have JDK. Even if you have Java installed, you might not have JDK (which is a wrapper around JRE).  
+1.  Make sure you have JDK. Even if you have Java installed, you might not have JDK (which is a wrapper around JRE).  
 `javac -version` will tell you if you have JDK. [Oracle JDK installation notes](https://www.ntu.edu.sg/home/ehchua/programming/howto/JDK_Howto.html).
 
-3.  Install maven if necessary.  
+2.  Install maven if necessary.  
 `sudo apt-get install maven`
+
+3.  Install Titan as instructed in the first grey box [here](https://github.com/bmeg/gaea/blob/master/README.md#usage). This assumes you have git set-up on your computer.
 
 4.  [Install sbt, or scala build tool](http://www.scala-sbt.org/0.13/docs/Setup.html).  
 Mac installation: [here](http://www.scala-sbt.org/0.13/docs/Installing-sbt-on-Mac.html)  
