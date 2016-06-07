@@ -12,6 +12,14 @@
 Mac installation: [here](http://www.scala-sbt.org/0.13/docs/Installing-sbt-on-Mac.html)  
 Linux installation: [here](http://www.scala-sbt.org/0.13/docs/Installing-sbt-on-Linux.html)
 
+Add the following options to the bottom of your `/usr/local/etc/sbtopts`:
+
+```
+-J-D-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=9911
+-J-XX:-UseConcMarkSweepGC
+-J-Xmx4G
+```
+
 5.  Install Cassandra.    
 ```
 wget http://apache.mesi.com.ar/cassandra/3.5/apache-cassandra-3.5-bin.tar.gz
