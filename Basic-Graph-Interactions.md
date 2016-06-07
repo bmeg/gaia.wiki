@@ -2,9 +2,9 @@
 
 ```
 > sbt server/console
-server> import bmeg.gaea.titan.Titan
+server> import gaea.titan.Titan
 server> import gremlin.scala._
-server> val graph = Titan.connect(Titan.configuration(Map[String, String]()))
+server> val graph = Titan.defaultGraph()
 ```
 
 Find how many patients have TP53 mutations
