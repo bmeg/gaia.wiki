@@ -2,7 +2,7 @@
 `git clone git@github.com:bmeg/gaea.git` for SSH  
 `git clone https://github.com/bmeg/gaea.git` for HTTPS
 
-*  With Cassandra running in a separate window as described in [Required Software and Setup](https://github.com/bmeg/gaea/wiki/Required-Software-and-Setup.md), start the Gaea console and run the migration:
+*  With Cassandra running in a separate window as described in [Required Software and Setup](https://github.com/bmeg/gaea/wiki/Required-Software-and-Setup), start the Gaea console and run the migration:
 
 ```
 cd gaea
