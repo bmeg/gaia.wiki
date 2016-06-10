@@ -21,10 +21,10 @@ res1: String = biosample
 
 Check the edges that point out from/in to the vertex:
 ```
-scala> vertex.outE.label.toSet
+server> vertex.outE.label.toSet
 res2: Set[String] = Set(sampleOf)
 
-scala> vertex.inE.label.toSet
+server> vertex.inE.label.toSet
 res3: Set[String] = Set(tumorSample)
 ```
 
