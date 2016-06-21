@@ -20,7 +20,7 @@ This will import all the hugo gene names and create the initial indexes.
 `val graph = gaea.titan.Titan.defaultGraph()`
 
 *  Test out a query:  
-`gaea.feature.Feature.findSynonym(graph) ("NRPS998")`  
+`gaea.feature.Feature.findSynonym(graph) ("feature:NRPS998")`  
 This should return `Option[String] = Some(AASDH)`
 
 **[Note on stopping the server](https://github.com/bmeg/gaea/wiki/Stopping-Server)**
